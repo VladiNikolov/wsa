@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<title>CV - Владимир Николов</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+<style>
+  :root {
+    --accent: #1f4e8c;
+    --tag-bg: #b9bfc9;
+    --tag-text: #2b2b2b;
+    --text: #2b2b2b;
+    --muted: #6b6b6b;
+    --link: #1f4e8c;
+    --rule: #222222;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    font-family: "Ubuntu", "Segoe UI", Arial, sans-serif;
+    color: var(--text);
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 30px;
+    line-height: 1.5;
+  }
+
+  /* ===== ХЕДЪР ===== */
+  header h1 {
+    margin: 0 0 8px 0;
+    font-size: 34px;
+    font-weight: 500;
+    color: var(--text);
+  }
+
+  header p.summary {
+    margin: 0 0 18px 0;
+    color: var(--text);
+    font-size: 14.5px;
+  }
+
+  header p.summary b { font-weight: 700; }
+
+  .rule {
+    border: none;
+    border-top: 1.5px solid var(--rule);
+    margin: 0 0 10px 0;
+  }
+
+  .contact-line {
+    display: flex;
+    gap: 40px;
+    font-size: 14px;
+    color: var(--text);
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+  }
+
+ .contact-line {
+  display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: center;     /* Aligns icon and text vertically */
+  gap: 50px;                /* Adds clean spacing between icon and text */
+}
+
+.contact-line a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none; /* Removes the underline */
+  color: inherit;         /* Matches your existing text color */
+}
+
+.contact-line span { 
+  white-space: nowrap; 
+}
+
+  /* ===== ДВЕ КОЛОНИ ===== */
+  .layout {
+    display: flex;
+    gap: 40px;
+  }
+
+  .col-left  { flex: 1.6; }
+  .col-right { flex: 1; }
+
+  section { margin-bottom: 28px; }
+
+  h2 {
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: var(--text);
+    margin: 0 0 16px 0;
+    text-transform: uppercase;
+  }
+
+  /* ===== ЕДИН ЗАПИС ОПИТ / ОБРАЗОВАНИЕ ===== */
+  .entry { margin-bottom: 18px; }
+
+  .entry-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+  }
+
+  .entry-title h3 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--text);
+  }
+
+  .entry .company-line {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+  }
+
+  .entry .company {
+    font-size: 15px;
+    color: var(--text);
+    margin: 0;
+  }
+
+  .entry .date {
+    font-size: 12.5px;
+    color: var(--muted);
+    font-style: italic;
+    white-space: nowrap;
+  }
+
+  .entry .location {
+    font-size: 12.5px;
+    color: var(--muted);
+    font-style: italic;
+    white-space: nowrap;
+  }
+
+  .entry .label {
+    font-size: 12.5px;
+    color: var(--muted);
+    font-style: italic;
+    margin: 6px 0 4px 0;
+  }
+
+  .entry ul {
+    margin: 4px 0 0 0;
+    padding-left: 16px;
+    font-size: 13.5px;
+    list-style: none;
+  }
+
+  .entry ul li {
+    margin-bottom: 3px;
+    position: relative;
+  }
+
+  .entry ul li::before {
+    content: "–";
+    position: absolute;
+    left: -16px;
+    color: var(--text);
+  }
+
+  /* ===== ТАГОВЕ ===== */
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .tag {
+    background: var(--tag-bg);
+    color: var(--tag-text);
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-size: 12.5px;
+    white-space: nowrap;
+  }
+
+  /* ===== СЕРТИФИКАТИ ===== */
+  .cert { margin-bottom: 10px; }
+  .cert .cert-name { font-size: 13.5px; font-weight: 700; }
+  .cert .cert-link {
+    font-size: 12.5px;
+    padding-left: 14px;
+    position: relative;
+  }
+  .cert .cert-link::before {
+    content: "–";
+    position: absolute;
+    left: 0;
+  }
+  .cert a {
+    color: var(--link);
+    text-decoration: none;
+    word-break: break-all;
+  }
+  .cert a:hover { text-decoration: underline; }
+
+  /* ===== ЕЗИЦИ ===== */
+  .language { margin-bottom: 10px; }
+  .language .lang-name { font-size: 13.5px; }
+  .language .lang-level {
+    font-size: 12.5px;
+    color: var(--muted);
+    font-style: italic;
+  }
+
+  /* Печат / PDF */
+  @media print {
+    @page {
+      margin: 14mm 12mm;
+    }
+
+    body {
+      padding: 0;
+      max-width: 100%;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+      color-adjust: exact;
+    }
+
+    .entry,
+    .cert,
+    .language,
+    section {
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    h2 {
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+
+    a {
+      color: var(--link) !important;
+    }
+  }
+</style>
+</head>
+<body>
+
+  <!-- ===================== ХЕДЪР ===================== -->
+  <header>
+    <h1>Владимир Николов</h1>
+    <p class="summary">
+      <b>Microsoft System Administrator</b> | IT специалист с опит в поддръжка на Windows Server среди, Active Directory и
+      корпоративна ИТ инфраструктура
+    </p>
+    <hr class="rule">
+    <div class="contact-line">
+      <span><a href="mailto: vladimir.pl.nikolov@gmail.com"><i class="bi bi-envelope-fill"></i> vladimir.pl.nikolov@gmail.com</a></span>
+      <span><i class="bi bi-phone-fill"></i> +359 899 340 110</span>
+      <span><i class="bi bi-pin-map-fill"></i> София</span>
+      <span><i class="bi bi-globe"></i> https://my.site</span>
+    </div>
+    <hr class="rule">
+  </header>
+
+  <div class="layout">
+
+    <!-- ===================== ЛЯВА КОЛОНА ===================== -->
+    <div class="col-left">
+
+      <section id="opit">
+        <h2>Професионален опит</h2>
+
+        <div class="entry">
+          <div class="entry-title">
+            <h3>IT Support Specialist</h3>
+          </div>
+          <div class="company-line">
+            <p class="company">Lirex BS</p>            
+            <span class="location">София</span>
+          </div>
+          <div class="entry-title">
+            <span class="date">07/2024 - Сега</span>
+          </div>
+          <div class="label">Основни задължения</div>
+          <ul>
+            <li>Инсталиране, конфигуриране, поддръжка и Hardening на Windows Server (2016 - 2022) и клиентски станции (Windows 10/11) съгласно фирмени политики за сигурност</li>
+            <li>Управление на потребителски идентичности, роли, права за достъп и групови политики чрез Active Directory и GPO</li>
+            <li>Администриране на централизиран Patch Management чрез WSUS и управление на системи за архивиране с Veeam Backup & Replication</li>
+            <li>Проактивен мониторинг на критична инфраструктура чрез Zabbix</li>
+            <li>Диагностика и отстраняване на софтуерни/хардуерни инциденти в рамките на дефинирани SLA</li>
+            <li>Участие в проекти по миграция на инфраструктура и операционни системи към по-нови версии</li>
+            <li>Участие в проекти за внедряване на нови технологии и решения</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-title">
+            <h3>Manager Technical Support</h3>
+          </div>
+          <div class="company-line">
+            <p class="company">CopyShop</p>
+            <span class="location">София</span>
+          </div>
+          <div class="entry-title">
+            <span class="date">02/2010 - 07/2024</span>
+          </div>
+          <div class="label">Основни задължения</div>
+          <ul>
+            <li>Управление на малък бизнес (500+ клиенти)</li>
+            <li>Диагностика и решаване на хардуерни и софтуерни проблеми</li>
+            <li>Комуникация с клиенти и потребители при технически казуси</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-title">
+            <h3>Maintenance Technician</h3>
+          </div>
+          <div class="company-line">
+            <p class="company">Multitech</p>
+            <span class="location">София</span>
+          </div>
+          <div class="entry-title">
+            <span class="date">11/2007 - 10/2009</span>
+          </div>
+          <div class="label">Основни задължения</div>
+          <ul>
+            <li>Настройка и конфигурация на производствено оборудване</li>
+            <li>Планиране и извършване на регулярна техническа профилактика и превантивна поддръжка за намаляване на downtime</li>
+            <li>Диагностика и отстраняване на технически проблеми</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-title">
+            <h3>Shift Manager</h3>
+          </div>
+          <div class="company-line">
+            <p class="company">EPIQ EA</p>
+            <span class="location">Ботевград</span>
+          </div>
+          <div class="entry-title">
+            <span class="date">01/2007 - 10/2007</span>
+          </div>
+          <div class="label">Основни задължения</div>
+          <ul>
+            <li>Оперативно управление на производствения процес и ефективно ръководене на екип от 90+ служители</li>
+            <li>Разпределяне на задачи, контрол на качеството на изпълнението и следене за стриктното спазване на вътрешни процедури, стандарти и правила за безопасност.</li>
+          </ul>
+        </div>
+
+      </section>
+
+      <section id="obrazovanie">
+        <h2>Образование и курсове</h2>
+
+        <div class="entry">
+          <div class="entry-title">
+            <h3>Windows System Administration</h3>
+          </div>
+          <div class="company-line">
+            <p class="company">SoftUni</p>
+            <span class="location">София</span>
+          </div>
+          <div class="entry-title">
+            <span class="date">03/2024 - 05/2024</span>
+          </div>
+        </div>
+
+        <div class="entry">
+          <div class="entry-title">
+            <h3>Python Web Developer</h3>
+          </div>
+          <div class="company-line">
+            <p class="company">SoftUni</p>
+            <span class="location">София</span>
+          </div>
+          <div class="entry-title">
+            <span class="date">01/2022 - 05/2023</span>
+          </div>
+        </div>
+
+        <div class="entry">
+          <div class="entry-title">
+            <h3>Компютърни системи и технологии</h3>
+          </div>
+          <div class="company-line">
+            <p class="company">Обединен Технически Колеж към ТУ София</p>
+            <span class="location">Ботевград</span>
+          </div>
+          <div class="entry-title">
+            <span class="date">09/2002 - 06/2006</span>
+          </div>
+        </div>
+
+      </section>
+
+    </div>
+
+    <!-- ===================== ДЯСНА КОЛОНА ===================== -->
+    <div class="col-right">
+
+      <section id="umenia">
+        <h2>Умения</h2>
+        <div class="tags">
+          <span class="tag">Аналитично мислене</span>
+          <span class="tag">Умение за работа в екип</span>
+          <span class="tag">Опит с диагностика и разрешаване на IT проблеми</span>
+          <span class="tag">Умение за приоритизиране на задачи</span>
+          <span class="tag">Комуникационни умения</span>
+          <span class="tag">Отговорност</span>
+          <span class="tag">Организираност</span>
+          <span class="tag">Самостоятелност</span>
+        </div>
+      </section>
+
+<section id="tehnicheski-umenia">
+  <h2>Технически умения</h2>
+  <div class="tags">
+    <!-- Сървърна администрация & Инфраструктура -->
+    <span class="tag">Windows Server (2016-2022)</span>
+    <span class="tag">Windows 10/11</span>
+    <span class="tag">Active Directory & GPO</span>
+    <span class="tag">DHCP</span>
+    <span class="tag">PowerShell</span>
+    
+    <!-- Microsoft Екосистема (Разделени пощенски системи) -->
+    <span class="tag">Exchange Server</span>
+    <span class="tag">Microsoft 365 Administration</span>
+    
+    <!-- Виртуализация, Архивиране & Мониторинг -->
+    <span class="tag">OS Deployment & Migration</span>
+    <span class="tag">Hyper-V & VMware</span>
+    <span class="tag">WSUS</span>
+    <span class="tag">Veeam Backup & Replication</span>
+    <span class="tag">Zabbix</span>
+
+    <!-- Сигурност & Мрежи -->
+    <span class="tag">Azure Security & Compliance</span>
+    <span class="tag">Server Hardening & Security Policies</span>
+        
+    <!-- Процеси -->
+    <span class="tag">Incident & Request Management (ITIL/SLA)</span>
+    <span class="tag">Техническа документация</span>
+  </div>
+</section>
+
+      <section id="sertifikati">
+        <h2>Сертификати</h2>
+
+        <div class="cert">
+          <div class="cert-name">Windows System Administration (03/2024)</div>
+          <div class="cert-link"><a href="https://softuni.bg/certificates/details/216074/a3c533fb" target="_blank">https://softuni.bg/certificates/details/216074/a3c533fb</a></div>
+        </div>
+
+        <div class="cert">
+          <div class="cert-name">Python Web Basics (05/2023)</div>
+          <div class="cert-link"><a href="https://softuni.bg/certificates/details/215271/16a68749" target="_blank">https://softuni.bg/certificates/details/215271/16a68749</a></div>
+        </div>
+
+        <div class="cert">
+          <div class="cert-name">Programming Python OOP (02/2023)</div>
+          <div class="cert-link"><a href="https://softuni.bg/certificates/details/169724/c7f5f6cb" target="_blank">https://softuni.bg/certificates/details/169724/c7f5f6cb</a></div>
+        </div>
+
+        <div class="cert">
+          <div class="cert-name">Programming Basics JavaScript (01/2023)</div>
+          <div class="cert-link"><a href="https://softuni.bg/certificates/details/158805/0c068397" target="_blank">https://softuni.bg/certificates/details/158805/0c068397</a></div>
+        </div>
+
+        <div class="cert">
+          <div class="cert-name">Python Advanced (09/2022)</div>
+          <div class="cert-link"><a href="https://softuni.bg/certificates/details/143104/62241a65" target="_blank">https://softuni.bg/certificates/details/143104/62241a65</a></div>
+        </div>
+
+        <div class="cert">
+          <div class="cert-name">Programming Fundamentals Python (05/2022)</div>
+          <div class="cert-link"><a href="https://softuni.bg/certificates/details/138909/cf432c44" target="_blank">https://softuni.bg/certificates/details/138909/cf432c44</a></div>
+        </div>
+
+        <div class="cert">
+          <div class="cert-name">Programming Basics Python (01/2022)</div>
+          <div class="cert-link"><a href="https://softuni.bg/certificates/details/124806/cce5f153" target="_blank">https://softuni.bg/certificates/details/124806/cce5f153</a></div>
+        </div>
+
+      </section>
+
+      <section id="ezici">
+        <h2>Езици</h2>
+
+        <div class="language">
+          <div class="lang-name">Български език</div>
+          <div class="lang-level">Майчин</div>
+        </div>
+
+        <div class="language">
+          <div class="lang-name">Английски език</div>
+          <div class="lang-level">Работно ниво</div>
+        </div>
+
+      </section>
+
+      <section id="interesi">
+        <h2>Интереси</h2>
+        <div class="tags">
+          <span class="tag">хайкинг</span>
+          <span class="tag">тенис на маса</span>
+          <span class="tag">шах</span>
+        </div>
+      </section>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
