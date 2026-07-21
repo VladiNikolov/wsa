@@ -1,0 +1,88 @@
+{
+  "meta": {
+    "title": "Vladimir Nikolov CV"
+  },
+  "header": {
+    "name": "Vladimir Nikolov",
+    "summary": "IT specialist experienced in supporting Windows Server environments, Active Directory and corporate IT infrastructure",
+    "location": "Sofia",
+    "botevgrad": "Botevgrad"
+  },
+  "labels": {
+    "duties": "Key Responsibilities",
+    "present": "Present"
+  },
+  "sections": {
+    "experience": "Professional Experience",
+    "education": "Education & Courses",
+    "skills": "Skills",
+    "techSkills": "Technical Skills",
+    "certificates": "Certificates",
+    "languages": "Languages",
+    "interests": "Interests"
+  },
+  "experience": {
+    "lirex": {
+      "duties": [
+        "Administration of infrastructure with physical and virtual servers (Windows Server 2016/2022), as well as virtual machines (Windows / Linux — CentOS, Ubuntu, Debian)",
+        "Support of 100+ workstations (Windows 10/11) in accordance with company security policies",
+        "Management of user identities, roles, access rights and group policies through Active Directory and GPO",
+        "Administration of centralized Patch Management via WSUS and management of backup systems with Veeam Backup & Replication",
+        "Proactive monitoring of critical infrastructure via Zabbix",
+        "Diagnosis and resolution of software/hardware incidents within defined SLAs",
+        "Participation in infrastructure and operating system migration projects",
+        "Participation in projects for implementing new technologies and solutions",
+        "Support of legacy systems"
+      ]
+    },
+    "copyshop": {
+      "duties": [
+        "Management of a small business (500+ clients)",
+        "Diagnosis and resolution of hardware and software issues",
+        "Communication with clients and users on technical matters"
+      ]
+    },
+    "multitech": {
+      "duties": [
+        "Setup and configuration of production equipment",
+        "Planning and performing regular technical maintenance and preventive service to reduce downtime",
+        "Diagnosis and troubleshooting of technical issues"
+      ]
+    },
+    "epiq": {
+      "duties": [
+        "Operational management of the production process and effective leadership of a team of 90+ employees",
+        "Task distribution, quality control of execution, and ensuring strict compliance with internal procedures, standards and safety rules."
+      ]
+    }
+  },
+  "education": {
+    "utc": {
+      "title": "Computer Systems and Technologies",
+      "company": "United Technical College at TU Sofia"
+    }
+  },
+  "skills": [
+    "Analytical thinking",
+    "Team-work skills",
+    "Experience with IT troubleshooting",
+    "Task prioritization skills",
+    "Communication skills",
+    "Responsibility",
+    "Organizational skills",
+    "Self-reliance"
+  ],
+  "techSkills": {
+    "docs": "Technical documentation"
+  },
+  "languages": {
+    "bg": {
+      "name": "Bulgarian",
+      "level": "Native"
+    },
+    "en": {
+      "name": "English",
+      "level": "Working proficiency"
+    }
+  }
+}

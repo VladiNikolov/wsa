@@ -1,0 +1,250 @@
+:root {
+  --bg: #ffffff;
+  --accent: #1f4e8cb4;
+  --tag-bg: #1f4e8cb4;
+  --tag-text: #2b2b2b;
+  --text: #2b2b2b;
+  --muted: #6b6b6b;
+  --link: #1f4e8c;
+  --rule: #222222;
+  --toolbar-bg: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: "Ubuntu", "Segoe UI", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 30px;
+  line-height: 1.5;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.toolbar {
+  position: fixed;
+  top: 18px;
+  right: 18px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  z-index: 100;
+}
+
+.lang-switch {
+  display: flex;
+  gap: 4px;
+  background: var(--toolbar-bg);
+  border: 1.5px solid var(--rule);
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+.lang-switch button {
+  border: none;
+  background: var(--toolbar-bg);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 7px 14px;
+  cursor: pointer;
+}
+
+.lang-switch button.active {
+  background: var(--accent);
+  color: #fff;
+}
+
+.theme-toggle,
+.print-btn {
+  width: 34px;
+  height: 34px;
+  border: 1.5px solid var(--rule);
+  border-radius: 6px;
+  background: var(--toolbar-bg);
+  color: var(--text);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+header h1 {
+  margin: 0 0 8px 0;
+  font-size: 34px;
+  font-weight: 500;
+  color: var(--text);
+}
+
+header p.summary {
+  margin: 0 0 18px 0;
+  color: var(--text);
+  font-size: 14.5px;
+}
+
+header p.summary b { font-weight: 700; }
+
+.rule {
+  border: none;
+  border-top: 1.5px solid var(--rule);
+  margin: 0 0 10px 0;
+}
+
+.contact-line {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  font-size: 14px;
+  color: var(--text);
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.contact-line a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.contact-line span {
+  white-space: nowrap;
+}
+
+/* ===== ДВЕ КОЛОНИ ===== */
+.layout {
+  display: flex;
+  gap: 40px;
+}
+
+.col-left  { flex: 1.6; }
+.col-right { flex: 1; }
+
+section { margin-bottom: 28px; }
+
+h2 {
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: var(--text);
+  margin: 0 0 16px 0;
+  text-transform: uppercase;
+}
+
+.entry { margin-bottom: 18px; }
+
+.entry-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+
+.entry-title h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.entry .company-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+
+.entry .company {
+  font-size: 15px;
+  color: var(--text);
+  margin: 0;
+}
+
+.entry .date {
+  font-size: 12.5px;
+  color: var(--muted);
+  font-style: italic;
+  white-space: nowrap;
+}
+
+.entry .location {
+  font-size: 12.5px;
+  color: var(--muted);
+  font-style: italic;
+  white-space: nowrap;
+}
+
+.entry .label {
+  font-size: 12.5px;
+  color: var(--muted);
+  font-style: italic;
+  margin: 6px 0 4px 0;
+}
+
+.entry ul {
+  margin: 4px 0 0 0;
+  padding-left: 16px;
+  font-size: 13.5px;
+  list-style: none;
+}
+
+.entry ul li {
+  margin-bottom: 3px;
+  position: relative;
+}
+
+.entry ul li::before {
+  content: "–";
+  position: absolute;
+  left: -16px;
+  color: var(--text);
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag {
+  background: var(--tag-bg);
+  color: var(--tag-text);
+  padding: 6px 12px;
+  border-radius: 5px;
+  font-size: 12.5px;
+  white-space: nowrap;
+}
+
+.cert { margin-bottom: 10px; }
+.cert .cert-name { font-size: 13.5px; font-weight: 700; }
+.cert .cert-link {
+  font-size: 12.5px;
+  padding-left: 14px;
+  position: relative;
+}
+.cert .cert-link::before {
+  content: "–";
+  position: absolute;
+  left: 0;
+}
+.cert a {
+  color: var(--link);
+  text-decoration: none;
+  word-break: break-all;
+}
+.cert a:hover { text-decoration: underline; }
+
+.language { margin-bottom: 10px; }
+.language .lang-name { font-size: 13.5px; }
+.language .lang-level {
+  font-size: 12.5px;
+  color: var(--muted);
+  font-style: italic;
+}

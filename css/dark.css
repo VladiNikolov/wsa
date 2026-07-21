@@ -1,0 +1,11 @@
+html[data-theme="dark"] {
+  --bg: #14171c;
+  --accent: #5b9bff;
+  --tag-bg: #262b34;
+  --tag-text: #dfe3ea;
+  --text: #e6e9ef;
+  --muted: #98a1af;
+  --link: #5b9bff;
+  --rule: #3a4048;
+  --toolbar-bg: #1c2028;
+}
