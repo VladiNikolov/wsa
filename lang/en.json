@@ -24,7 +24,7 @@
   "experience": {
     "lirex": {
       "duties": [
-        "Administration of infrastructure with physical and virtual servers (Windows Server 2016/2022), as well as virtual machines (Windows / Linux — CentOS, Ubuntu, Debian)",
+        "Administration of infrastructure with physical and virtual servers (Windows Server 2016/2022), as well as virtual machines (Windows 10/11) in Hyper-V environment",
         "Support of 100+ workstations (Windows 10/11) in accordance with company security policies",
         "Management of user identities, roles, access rights and group policies through Active Directory and GPO",
         "Administration of centralized Patch Management via WSUS and management of backup systems with Veeam Backup & Replication",
